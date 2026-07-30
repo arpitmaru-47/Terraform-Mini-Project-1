@@ -1,11 +1,8 @@
-# Terraform
-.terraform/
+.Terraform/
 *.tfstate
 *.tfstate.*
 .terraform.lock.hcl
 
-# IDE
 .vscode/
 
-# OS Files
 .DS_Store
